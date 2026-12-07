@@ -36,6 +36,28 @@ Runner E is interesting — the pieces are meant to be yellowish (orange yellow 
 
 One of the challenges with building Gunpla is the organization of pieces for airbrushing. Sometimes I sort by concern (head, body, arms, etc), by color, and yet other times I will sort by runner. The latter won't work so well here (and doesn't work so well in general), as some runners are multicolored. This was an issue with the Gquuuuuux kit — some of the green-blue pieces were mixed together, and after priming them, it was difficult to tell which color ought to be applied to each. It would be helpful of Bandai to include a more thorough color guide in the manuals, something like, "Runner B, pieces 1 - 11, 13, and 16 - 22: Wine red."
 
-## separation
+## note on process
 
-Since E is an easy place to start, I nipped, sanded, and otherwise prepped those pieces. My current storage method is placing pieces in labeled bags. Works pretty well. Not married to it.
+The current process is a three-step workflow designed around painting.
+
+1. Pre-paint
+    1. Nip
+    2. Sand
+    3. Bag
+2. Final inspection (under better lighting)
+    1. Resand
+    2. Glue (where applicable)
+    3. Fill gaps (liquid sprue)
+3. Paint
+    1. Prime (rattle can or airbrush)
+    2. Inspect
+    3. Airbrush
+    4. Gloss coat (as needed, depends on paint finish)
+    5. Waterslides, other decals
+    6. Effects (as needed)
+    7. Matte coat
+    8. Weather (as needed)
+
+## Something
+
+Words go here
