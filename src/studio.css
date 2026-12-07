@@ -11,3 +11,7 @@
 .media-library .copy-markdown img{width:18px;height:18px;border-radius:0;object-fit:contain}
 
 .toastui-editor-defaultUI>.toastui-editor-toolbar{position:sticky;top:0;z-index:40;background:#fafbf8}
+
+.toastui-editor-defaultUI .table-action{width:auto;padding:0 8px;margin:7px 2px;height:30px;border:1px solid #cbd2bd;border-radius:3px;background:#fafbf8;color:#343b2c;font:11px var(--font-body)}
+.toastui-editor-defaultUI .table-action:not(:disabled):hover{background:#e5eadc}
+.toastui-editor-defaultUI .table-action:disabled{cursor:default}
