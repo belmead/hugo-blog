@@ -14,5 +14,3 @@ Given how long it takes for me to complete a kit, Red Gundam is likely the last 
 | Bags | 3 |
 | Runners | 11 |
 | Colors | 12 |
-
-
