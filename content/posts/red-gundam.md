@@ -9,7 +9,7 @@ nav: false
 ---
 # last plamo of the year
 
-Given how long it takes for me to complete a kit, Red Gundam is likely the last one of the year (and will likely carry into 2027). I enjoyed Gquuuuuux, though it was a bit more slice-of-life than I'm used to. I enjoyed Eva and FLCL when I saw them \~25 years ago, and it was nice to see the influences present here. Admittedly I did not care for the suit designs at first (especially the Zaku) but they have grown on me.![red-gundam-box-enhanced.jpg](/uploads/red-gundam-box-enhanced-8210d295-f312-42f8-924f-0497eb688605.jpg)
+Given how long it takes for me to complete a kit, Red Gundam will be the last gunpla of the year (and will likely carry into 2027). I enjoyed Gquuuuuux, though it was a bit more slice-of-life than I'm used to. I enjoyed Eva and FLCL when I saw them \~25 years ago, and it was nice to see the influences present here. Admittedly I did not care for the suit designs at first (especially the Zaku) but they have grown on me.![red-gundam-box-enhanced.jpg](/uploads/red-gundam-box-enhanced-8210d295-f312-42f8-924f-0497eb688605.jpg)
 
 ## box contents
 
