@@ -15,3 +15,6 @@
 .toastui-editor-defaultUI .table-action{width:auto;padding:0 8px;margin:7px 2px;height:30px;border:1px solid #cbd2bd;border-radius:3px;background:#fafbf8;color:#343b2c;font:11px var(--font-body)}
 .toastui-editor-defaultUI .table-action:not(:disabled):hover{background:#e5eadc}
 .toastui-editor-defaultUI .table-action:disabled{cursor:default}
+
+.toastui-editor-ww-container img{cursor:grab}
+.toastui-editor-ww-container :is(img, .image-link).ProseMirror-selectednode{outline:2px solid #52653b;outline-offset:3px}
