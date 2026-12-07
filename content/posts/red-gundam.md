@@ -43,8 +43,9 @@ The current process is a three-step workflow designed around painting.
 
 1. Pre-paint
     1. Nip
-    2. Sand
-    3. Bag
+    2. Rescribe (where applicable)
+    3. Sand
+    4. Bag
 2. Final inspection (under better lighting)
     1. Resand
     2. Glue (where applicable)
