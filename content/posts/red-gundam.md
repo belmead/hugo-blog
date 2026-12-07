@@ -25,7 +25,6 @@ I was bit surprised at the number of runners as well as the number of colors fou
 
 ## color concerns
 
-
 There is a single blueish piece (Twin Eye, A22) that would necessitate buying a pot of Clear Blue (C50) so I might see if I can just fake it so as to avoid that purchase. Paint sprawl is real.
 
 ![red-gundam-stickers-enhanced.jpg](/uploads/red-gundam-stickers-enhanced-484a840e-1e91-4bb7-a285-16800a308adc.jpg)
@@ -34,7 +33,9 @@ Runner E is interesting — the pieces are meant to be yellowish (orange yellow 
 
 ![red-gundam-runner-e-enhanced.jpg](/uploads/red-gundam-runner-e-enhanced-ab456360-24f5-4b58-b6f5-2d21cced8c65.jpg)
 
-One of the challenges with building Gunpla is the organization of pieces for airbrushing. Sometimes I sort by concern (head, body, arms, etc), by color, and yet other times I will sort by runner. The latter won't work so well here (and doesn't work so well in general), as some runners are multicolored. This was an issue with the Gquuuuuux kit — some of the green-blue pieces were mixed together, and after priming them, it was difficult to tell which color ought to be applied to each. It would be helpful of Bandai to include a more thorough color guide in the manuals, something like, "Runner B, pieces 1 - 11, 13, and 16 - 22: Wine red."
+One of the challenges with building Gunpla is the organization of pieces for airbrushing. Sometimes I sort by concern (head, body, arms, etc), by color, and yet other times I will sort by runner. The latter won't work so well here (and doesn't work so well in general), as some runners are multicolored. This was an issue with the Gquuuuuux kit — some of the green-blue pieces were mixed together, and after priming them, it was difficult to tell which color ought to be applied to each. It would be helpful of Bandai to include a more thorough color guide in the manuals, something like, "Runner B, pieces 1 - 11, 13, and 16 - 22: Wine red." Perhaps something like this:
+
+![image.png](/uploads/image-d2e2bd7a-0c57-45a7-b2e0-d6c4c3198cb0.png)
 
 ## note on process
 
@@ -57,6 +58,8 @@ The current process is a three-step workflow designed around painting.
     6. Effects (as needed)
     7. Matte coat
     8. Weather (as needed)
+
+You may have noticed I do not have a clean or wash stage in step 1. At some point in my plamo life, I just... stopped washing the pieces. I found that pieces with hand oil present has zero effect on priming. Provided the primer can stick to the piece — and it always does — the lacquer isn't affected, so I find washing an unnecessary step that only serves to waste time. frostedsnow [mentions](https://youtu.be/MJqZnKh1pVA?t=285) her sanding efforts remove mold release, and I am sure it does, but I've never found pieces in the raw to present an issue when painting. That is to say, I've never found mold release to inhibit my painting, so I don't worry about it. This might not be the case for other kit manufacturers, but the Tamiya tank I am working on took primer just as well as the Bandai kits.
 
 ## Something
 
