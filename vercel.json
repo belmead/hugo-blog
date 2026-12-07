@@ -6,7 +6,7 @@
   "functions": {
     "api/shiro.mjs": {
       "includeFiles": "{content,dist/studio}/**",
-      "excludeFiles": "{.shiro,source-reference,output,test,docs,public,content/.history,content/.trash,node_modules/vite,node_modules/rolldown,node_modules/@rolldown}/**",
+      "excludeFiles": "{site,site.building,.shiro,source-reference,output,test,docs,public,content/.history,content/.trash,node_modules/vite,node_modules/rolldown,node_modules/@rolldown}/**",
       "maxDuration": 60
     }
   },
