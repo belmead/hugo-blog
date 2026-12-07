@@ -62,6 +62,8 @@ The current process is a three-step workflow designed around painting.
 
 You may have noticed I do not have a clean or wash stage in step 1. At some point in my plamo life, I just... stopped washing the pieces. I found that pieces with hand oil present has zero effect on priming. Provided the primer can stick to the piece — and it always does — the lacquer isn't affected, so I find washing an unnecessary step that only serves to waste time. frostedsnow [mentions](https://youtu.be/MJqZnKh1pVA?t=285) her sanding efforts remove mold release, and I am sure it does, but I've never found pieces in the raw to present an issue when painting. That is to say, I've never found mold release to inhibit my painting, so I don't worry about it. This might not be the case for other kit manufacturers, but the Tamiya tank I am working on took primer just as well as the Bandai kits.
 
-## Something
+## Bag Lineup
 
-Words go here
+All bags contain the pieces (sanded and rescribed [where applicable]), the runner identifier, and some extra runner for making liquid sprue if required.
+
+E Bag: ビームライフルイエロー部
