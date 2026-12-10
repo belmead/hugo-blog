@@ -55,10 +55,11 @@ The current process is a three-step workflow designed around painting.
     2. Inspect
     3. Airbrush
     4. Gloss coat (as needed, depends on paint finish)
-    5. Waterslides, other decals
-    6. Effects (as needed)
-    7. Matte coat
-    8. Weather (as needed)
+    5. Panel line (often skipped)
+    6. Waterslides, other decals
+    7. Effects (as needed)
+    8. Matte coat
+    9. Weather (as needed)
 
 You may have noticed I do not have a clean or wash stage in step 1. At some point in my plamo life, I just... stopped washing the pieces. I found that pieces with hand oil present has zero effect on priming. Provided the primer can stick to the piece — and it always does — the lacquer isn't affected, so I find washing an unnecessary step that only serves to waste time. frostedsnow [mentions](https://youtu.be/MJqZnKh1pVA?t=285) her sanding efforts remove mold release, and I am sure it does, but I've never found pieces in the raw to present an issue when painting. That is to say, I've never found mold release to inhibit my painting, so I don't worry about it. This might not be the case for other kit manufacturers, but the Tamiya tank I am working on took primer just as well as the Bandai kits.
 
@@ -66,4 +67,13 @@ You may have noticed I do not have a clean or wash stage in step 1. At some poin
 
 All bags contain the pieces (sanded and rescribed [where applicable]), the runner identifier, and some extra runner for making liquid sprue if required.
 
-E Bag: ビームライフルイエロー部
+B Bag (1): Feet (boot?) pieces, sub-thorax, sub-waist, & head vulcan piece (本体等レッド部:"Red part")
+B Bag (2): Shoulder+arm connections, upper leg, and neck pieces (ワインレッド部: "Wine red part")\*
+B Bag (3): Backpack, leg, beam saber, bit holders, & arm pieces (本体等ピンクー部: "Pink part")
+C Bag: Hammer, hands, thruster, & some beam rifle pieces (本体等ダークグレー部: "Dark gray part")
+D Bag: Shield frame, abdomen & thorax pieces (本体等レッド部:"Red part")
+E Bag: Collar, wrist guards, & scope reticle (ビームライフルイエロー部: "Yellow part")
+G Bag: Bits' internals & some beam rifle pieces (本体等ダークグレー部: "Dark gray part")
+H Bag: External bit pieces (本体等ピンクー部: "Pink part")
+
+\*This one is confusing. Does this mean *the only piece meant to wine red is the* neck piece, or everything from that runner section? There is no difference in runner color here and the other "red" sections (understandable, but confusion remains).
