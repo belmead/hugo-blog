@@ -9,7 +9,7 @@ nav: false
 ---
 # last plamo of the year
 
-Given how long it takes for me to complete a kit, Red Gundam will be the last gunpla of the year (and will likely carry into 2027). I enjoyed Gquuuuuux, though it was a bit more slice-of-life than I'm used to. I enjoyed Eva and FLCL when I saw them \~25 years ago, and it was nice to see the influences present here. Admittedly I did not care for the suit designs at first (especially the Zaku) but they have grown on me.![red-gundam-box-enhanced.jpg](/uploads/red-gundam-box-enhanced-8210d295-f312-42f8-924f-0497eb688605.jpg)
+Given how long it takes for me to complete a kit, Red Gundam will be the last gunpla of the year (and will likely carry into 2027). Gquuuuuux was a good watch, though it was a bit more slice-of-life than I'm used to. I enjoyed Eva and FLCL when I saw them \~25 years ago, and it was nice to see the influences present here. Admittedly I did not care for the suit designs at first (especially the Zaku) but they have grown on me.![red-gundam-box-enhanced.jpg](/uploads/red-gundam-box-enhanced-8210d295-f312-42f8-924f-0497eb688605.jpg)
 
 ## box contents
 
@@ -67,13 +67,19 @@ You may have noticed I do not have a clean or wash stage in step 1. At some poin
 
 All bags contain the pieces (sanded and rescribed [where applicable]), the runner identifier, and some extra runner for making liquid sprue if required.
 
-B Bag (1): Feet (boot?) pieces, sub-thorax, sub-waist, & head vulcan piece (本体等レッド部:"Red part")
-B Bag (2): Shoulder+arm connections, upper leg, and neck pieces (ワインレッド部: "Wine red part")\*
+A Bag (1): Twin eye (ツインアイブル部: "Blue part")
+A Bag (2): Shield (シールドライトグレー: "Light gray part")
+B Bag (1): Outer pipe collar (首ワインレッド部: "Wine red part")
+E Bag (1): Forearm pieces and collar (本体等イエロー部: "Yellow part")
+E Bag (2): Beam rifle reticle (ビームライフルイエロー部: "Yellow part")
+F Bag (1): Arm and leg parts, V fin, etc. (本体等ピンク部: "Pink part")
+H Bag: Bits (本体等ピンク部: "Pink part")
+\-\-\-
+B Bag (1): Feet (boot?) pieces, sub-thorax, sub-waist, & head vulcan piece (本体等レッド部: "Red part")
+B Bag (2): Shoulder+arm connections, upper leg, and neck pieces (ワインレッド部: "Wine red part")
 B Bag (3): Backpack, leg, beam saber, bit holders, & arm pieces (本体等ピンクー部: "Pink part")
 C Bag: Hammer, hands, thruster, & some beam rifle pieces (本体等ダークグレー部: "Dark gray part")
 D Bag: Shield frame, abdomen & thorax pieces (本体等レッド部:"Red part")
 E Bag: Collar, wrist guards, & scope reticle (ビームライフルイエロー部: "Yellow part")
 G Bag: Bits' internals & some beam rifle pieces (本体等ダークグレー部: "Dark gray part")
 H Bag: External bit pieces (本体等ピンクー部: "Pink part")
-
-\*This one is confusing. Does this mean *the only piece meant to wine red is the* neck piece, or everything from that runner section? There is no difference in runner color here and the other "red" sections (understandable, but confusion remains).
