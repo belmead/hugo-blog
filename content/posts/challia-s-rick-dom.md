@@ -17,5 +17,3 @@ words go here
 | Runners | 12 |
 | Colors | 13 |
 | Sticker sheets | 1 |
-
-
